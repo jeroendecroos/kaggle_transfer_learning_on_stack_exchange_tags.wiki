@@ -3,3 +3,4 @@
 * Submission page lies! Submission file should have extra quotes as in the example.
 * Some annoying people do not understand the rules. Hopefully, this could be fixed.
 * We should use cross-validation by topics for evaluation. I do NOT like the idea of adversarial validation.
+* RAKE algorithm is possibly working very well.
