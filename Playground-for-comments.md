@@ -4,3 +4,4 @@
 * Some annoying people do not understand the rules. Hopefully, this could be fixed.
 * We should use cross-validation by topics for evaluation. I do NOT like the idea of adversarial validation.
 * RAKE algorithm is possibly working very well.
+* There is a cheat way to get to 0.18, argh!
