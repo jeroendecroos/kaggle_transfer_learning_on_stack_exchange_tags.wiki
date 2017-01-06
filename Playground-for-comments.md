@@ -5,4 +5,5 @@
 * We should use cross-validation by topics for evaluation. I do NOT like the idea of adversarial validation.
 * RAKE algorithm is possibly working very well.
 * There is a cheat way to get to 0.18, argh!
-* I am quite annoyed... Many people do not get the rules. Greay area: may we use the test set to train a LM?
+* I am quite annoyed... Many people do not get the rules. Grey area: may we use the test set to train a LM?
+* I wonder, can one use local GPU?
